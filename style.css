@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+header h1 {
+  font-size: 1.3rem;
+  color: #ff6b6b;
+}
+
+.score-board {
+  background: #ffe66d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 1rem;
+  color: #2d3436;
+  box-shadow: 0 3px 0 #e1c640;
+}
+
+.mode-selector {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.mode-btn {
+  flex: 1;
+  padding: 10px 5px;
+  border: none;
+  border-radius: 15px;
+  background: #f1f2f6;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.mode-btn.active {
+  background: #4ecdc4;
+  color: white;
+  box-shadow: 0 4px 0 #36a39b;
+}
+
+.game-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 20px 15px;
+  border: 3px dashed #74b9ff;
+}
+
+.emoji-display {
+  font-size: 4.2rem;
+  margin-bottom: 10px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+#question-text {
+  font-size: 1.25rem;
+  color: #2d3436;
+  margin-bottom: 18px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.option-btn {
+  padding: 16px 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 16px;
+  background: #74b9ff;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #0984e3;
+  transition: transform 0.1s;
+}
+
+.option-btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #0984e3;
+}
+
+.option-btn.correct {
+  background: #2ecc71;
+  box-shadow: 0 5px 0 #27ae60;
+}
+
+.option-btn.wrong {
+  background: #ff7675;
+  box-shadow: 0 5px 0 #d63031;
+}
+
+.feedback {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 28px;
+}
+
+.next-btn, .install-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 14px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 18px;
+  background: #ff6b6b;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #d64545;
+}
+
+.install-btn {
+  background: #6c5ce7;
+  box-shadow: 0 5px 0 #4834d4;
+}
+
+.hidden {
+  display: none;
+}
